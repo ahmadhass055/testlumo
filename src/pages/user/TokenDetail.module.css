@@ -1,0 +1,364 @@
+.tokenView {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+/* Asset Selector Bar */
+.assetSelector {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid var(--glass-border);
+    margin: -40px -40px 0 -40px;
+    padding: 0 40px;
+    height: 64px;
+    scrollbar-width: none;
+}
+
+.assetSelector::-webkit-scrollbar {
+    display: none;
+}
+
+.selectorItem {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 24px;
+    min-width: 140px;
+    text-decoration: none;
+    position: relative;
+    transition: var(--transition);
+    opacity: 0.5;
+}
+
+.selectorItem:hover {
+    opacity: 0.8;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.selectorItem.active {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.selectorName {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.selectorBalance {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.selectorLine {
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    right: 10px;
+    height: 3px;
+    border-radius: 3px 3px 0 0;
+}
+
+/* Hero Section */
+.heroSection {
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+}
+
+.heroControls {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.backBtn,
+.heroIcon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+    border-radius: 12px;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.backBtn:hover,
+.heroIcon:hover {
+    background: var(--glass-bg);
+    color: var(--text-primary);
+}
+
+.heroRightActions {
+    display: flex;
+    gap: 8px;
+}
+
+.tokenFocus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.mainIconWrapper {
+    width: 120px;
+    height: 120px;
+    clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.mainIcon {
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+.balanceDisplay {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cryptoBalance {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.symbolText {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+.fiatBalance {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.heroActions {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.actionBtn {
+    flex: 1;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: transparent;
+    border: 1px solid var(--text-primary);
+    border-radius: 28px;
+    color: var(--text-primary);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.actionBtn:hover {
+    background: var(--text-primary);
+    color: var(--bg-color);
+}
+
+.circleBtn {
+    flex: 0 0 56px;
+    width: 56px;
+    padding: 0;
+}
+
+/* Chart Container */
+.chartContainer {
+    background: rgba(255, 255, 255, 0.01);
+    border-top: 1px solid var(--glass-border);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 40px 0;
+}
+
+.chartHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 40px 40px 40px;
+}
+
+.priceInfo label {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.currentPrice {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+}
+
+.currentPrice h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.up {
+    color: var(--success);
+    font-weight: 700;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.up small {
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 0.75rem;
+    margin-left: 4px;
+}
+
+.timeframes {
+    display: flex;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.timeframes button {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    padding: 8px 16px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.timeframes .activeTime {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+}
+
+.fullWidthChart {
+    height: 400px;
+    width: 100%;
+}
+
+/* History Section */
+.historySection {
+    padding: 60px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.historyHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.historyHeader h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.filterBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.historyList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.historyItem {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.historyItem:hover {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: var(--glass-border);
+}
+
+.txIconBox {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.txInfo {
+    flex: 1;
+}
+
+.txInfo h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.txInfo p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.txRight {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.amount {
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.date {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}

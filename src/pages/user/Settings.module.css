@@ -1,0 +1,171 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.header p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.mainGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.sectionTitle {
+    font-size: 0.9rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-secondary);
+    padding-left: 8px;
+}
+
+.itemList {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 24px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    background: none;
+    border-bottom: 1px solid var(--glass-border);
+    transition: var(--transition);
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.itemMain {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.itemIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.itemText {
+    text-align: left;
+}
+
+.itemLabel {
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 2px;
+}
+
+.itemSub {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.rightCol {
+    padding: 32px;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.backupCard {
+    background: rgba(129, 140, 248, 0.05);
+    border: 1px solid rgba(129, 140, 248, 0.2);
+    padding: 24px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.backupHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.backupHeader h4 {
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.backupCard p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.backupBtn {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+.dangerZone {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--glass-border);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.dangerZone h4 {
+    color: var(--error);
+}
+
+.deleteBtn {
+    border: 1px solid var(--error);
+    color: var(--error);
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.deleteBtn:hover {
+    background: var(--error);
+    color: white;
+}
+
+@media (max-width: 1000px) {
+    .mainGrid {
+        grid-template-columns: 1fr;
+    }
+}

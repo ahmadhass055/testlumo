@@ -1,0 +1,696 @@
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 32px;
+}
+
+.tableSection {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.sectionHeader {
+    margin-bottom: 24px;
+}
+
+.sectionHeader h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.balanceCard {
+    width: 100%;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: radial-gradient(circle at center, rgba(129, 140, 248, 0.1), transparent),
+        var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-lg);
+    border-radius: 32px;
+    min-height: 500px;
+}
+
+.heroLeft {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.heroCenter {
+    flex: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroRight {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.quickStatsRow {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.qStat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.qStat label {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.qStat span {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.heroActions {
+    display: flex;
+    gap: 16px;
+}
+
+.heroActionBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    color: var(--text-primary);
+    font-weight: 600;
+    transition: var(--transition);
+    text-decoration: none;
+}
+
+.heroActionBtn:hover {
+    background: var(--surface-hover);
+    transform: translateY(-2px);
+    border-color: var(--primary-color);
+}
+
+.distributionLabels {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.distLabelItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    text-decoration: none;
+    color: inherit;
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.distLabelItem:hover {
+    background: rgba(255, 255, 255, 0.03);
+    transform: translateX(4px);
+}
+
+.distLabelHead {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.distLabelHead i {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+.distLabelHead span {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+.distLabelValue {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.distLabelValue span {
+    font-weight: 800;
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+.distLabelValue label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-weight: 700;
+}
+
+.balanceHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.walletIcon {
+    width: 44px;
+    height: 44px;
+    background: var(--glass-bg);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+}
+
+.balanceAmount {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.balanceAmount h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.pctChange {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--success);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.quickActions {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.actionBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    color: var(--text-primary);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.actionBtn:hover {
+    background: var(--surface-hover);
+    transform: translateY(-2px);
+    border-color: var(--primary-color);
+}
+
+.chartSection {
+    grid-column: 1 / 2;
+    grid-row: auto;
+    padding: 32px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.chartPeriod {
+    display: flex;
+    gap: 8px;
+    background: var(--glass-bg);
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.chartPeriod button {
+    padding: 6px 14px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    transition: var(--transition);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.chartPeriod .activePeriod {
+    background: var(--primary-color);
+    color: white;
+}
+
+.gainersSection {
+    grid-column: 2 / 3;
+    grid-row: auto;
+    padding: 32px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.gainersList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.gainerItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+    transition: var(--transition);
+}
+
+.gainerItem:hover {
+    background: var(--glass-bg);
+    transform: translateX(4px);
+}
+
+.gainerMain {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.gainerIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+.gainerMain h4 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.miniChart {
+    width: 80px;
+    height: 40px;
+}
+
+.marketSection {
+    grid-column: 1 / 3;
+    grid-row: auto;
+    padding: 32px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.marketGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.marketCard {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: var(--transition);
+}
+
+.marketCard:hover {
+    background: var(--glass-bg);
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+}
+
+.marketCardInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.marketTokenHead {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marketIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
+
+.marketTokenHead h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.marketTokenHead p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.marketPrice {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.marketPrice .price {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.marketPrice span:last-child {
+    font-size: 0.75rem;
+}
+
+.marketGraph {
+    height: 60px;
+    width: 100%;
+}
+
+.networkSection {
+    grid-column: 1 / 3;
+    grid-row: auto;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 24px;
+}
+
+.networkList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.networkItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 14px;
+    border: 1px solid var(--glass-border);
+}
+
+.netInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.netDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+.netStats {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.netStatus {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.netLoad {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.assetsSection {
+    grid-column: 1 / 3;
+    grid-row: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4px;
+}
+
+.sectionHeader h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.viewAll {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.assetGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.assetCard {
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    text-decoration: none;
+    color: inherit;
+}
+
+.assetCard:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.assetInfo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.assetIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+
+.assetGraph {
+    flex: 1;
+    max-width: 100px;
+    margin: 0 15px;
+}
+
+.assetCard h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.assetCard p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.assetValue {
+    text-align: right;
+    min-width: 90px;
+}
+
+.val {
+    font-weight: 700;
+    color: var(--text-primary);
+    font-size: 1rem;
+    margin-bottom: 2px;
+}
+
+.up {
+    color: var(--success);
+    font-weight: 600;
+}
+
+.down {
+    color: var(--error);
+    font-weight: 600;
+}
+
+.activitySection {
+    grid-column: 1 / 3;
+    grid-row: auto;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-lg);
+    border-radius: 24px;
+}
+
+.transactionList {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+}
+
+.transactionList::-webkit-scrollbar {
+    height: 6px;
+}
+
+.transactionList::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.transactionList::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 10px;
+    opacity: 0.5;
+}
+
+.txItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid transparent;
+    transition: var(--transition);
+    min-width: 320px;
+    flex-shrink: 0;
+}
+
+.txItem:hover {
+    background: var(--glass-bg);
+    border-color: var(--glass-border);
+    transform: scale(1.02);
+}
+
+.txIcon {
+    width: 40px;
+    height: 40px;
+    background: var(--glass-bg);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+}
+
+.txMain {
+    flex: 1;
+}
+
+.txMain h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.txMain p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.txRight {
+    text-align: right;
+}
+
+.txAmount {
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+
+.txDate {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 1400px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .activitySection {
+        grid-column: 1 / 3;
+        grid-row: auto;
+    }
+}
