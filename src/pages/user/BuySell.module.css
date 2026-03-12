@@ -1,0 +1,372 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 1rem;
+    height: 100%;
+    align-items: start;
+}
+
+@media (max-width: 1100px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.leftSection,
+.rightSection {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Buy/Sell Toggle */
+.toggleWrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.toggleContainer {
+    background: var(--surface-color);
+    padding: 4px;
+    border-radius: 12px;
+    display: flex;
+    gap: 4px;
+    border: 1px solid var(--border-color);
+}
+
+.toggleBtn {
+    padding: 8px 32px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: var(--transition);
+}
+
+.toggleBtn.active {
+    background: var(--surface-hover);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Cards */
+.card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.cardTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Input Group */
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.inputLabel {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.inputWrapper {
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: var(--transition);
+}
+
+.inputWrapper:focus-within {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 1px var(--primary-glow);
+}
+
+.amountInput {
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    width: 60%;
+    outline: none;
+}
+
+.currencySelector {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 6px 12px;
+    background: var(--surface-hover);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.currencyIcon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: white;
+}
+
+/* Payment Methods */
+.paymentList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.paymentItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.paymentItem:hover {
+    background: var(--surface-hover);
+    border-color: var(--primary-color);
+}
+
+.paymentItem.active {
+    background: var(--surface-hover);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+.paymentInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.paymentIcon {
+    color: var(--text-secondary);
+}
+
+.paymentDetails {
+    display: flex;
+    flex-direction: column;
+}
+
+.paymentName {
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.paymentSubtext {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.feeInfo {
+    text-align: right;
+}
+
+.feeLabel {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.feeValue {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Alert */
+.alert {
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.2);
+    border-radius: 12px;
+}
+
+.alertIcon {
+    color: var(--warning);
+    flex-shrink: 0;
+}
+
+.alertContent h4 {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+.alertContent p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+/* Provider Offers */
+.providerHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.refreshTimer {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.offerList {
+    display: flex;
+    flex-direction: column;
+}
+
+.offerItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.offerItem:last-child {
+    border-bottom: none;
+}
+
+.providerInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.providerLogo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.providerNameContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.providerName {
+    font-weight: 600;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bestRateBadge {
+    background: var(--success);
+    color: var(--bg-color);
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.providerRate {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.offerAmount {
+    text-align: right;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.amountValue {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.amountUnit {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-left: 4px;
+}
+
+.offerFee {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.radioCircle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.offerItem.selected .radioCircle {
+    border-color: var(--primary-color);
+}
+
+.radioDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    transform: scale(0);
+    transition: var(--transition);
+}
+
+.offerItem.selected .radioDot {
+    transform: scale(1);
+}
+
+/* Review Button */
+.reviewBtn {
+    margin-top: auto;
+    width: 100%;
+    padding: 1.25rem;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(129, 140, 248, 0.3);
+}
+
+.reviewBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(129, 140, 248, 0.4);
+}

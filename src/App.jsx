@@ -12,6 +12,7 @@ import Receive from './pages/user/Receive';
 import Settings from './pages/user/Settings';
 import BusinessProfile from './pages/user/BusinessProfile';
 import MobileWallet from './pages/user/MobileWallet';
+import BuySell from './pages/user/BuySell';
 import AdminDashboard from './pages/admin/AdminDashboard';
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
         <Route path="/dashboard/receive" element={<Receive />} />
         <Route path="/dashboard/settings" element={<Settings />} />
         <Route path="/dashboard/business" element={<BusinessProfile />} />
+        <Route path="/dashboard/buy-sell" element={<BuySell />} />
         <Route path="/mobile" element={<MobileWallet />} />
         <Route path="/admin/*" element={<AdminDashboard />} />
         <Route path="/" element={<Navigate to="/login" replace />} />

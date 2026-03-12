@@ -8,7 +8,9 @@ import {
     Users,
     BarChart3,
     LogOut,
-    Briefcase
+    Briefcase,
+    ShoppingCart,
+    RefreshCw
 } from 'lucide-react';
 import styles from './Sidebar.module.css';
 
@@ -20,6 +22,8 @@ const Sidebar = ({ isAdmin }) => {
         { name: 'Dashboard', icon: <LayoutDashboard size={20} />, path: '/dashboard' },
         { name: 'My Cards', icon: <CreditCard size={20} />, path: '/dashboard/cards' },
         { name: 'Business', icon: <Briefcase size={20} />, path: '/dashboard/business' },
+        { name: 'Buy & Sell', icon: <ShoppingCart size={20} />, path: '/dashboard/buy-sell' },
+        { name: 'Swap', icon: <RefreshCw size={20} />, path: '/dashboard/swap' },
         { name: 'Send', icon: <ArrowUpRight size={20} />, path: '/dashboard/send' },
         { name: 'Receive', icon: <ArrowDownLeft size={20} />, path: '/dashboard/receive' },
         { name: 'Settings', icon: <Settings size={20} />, path: '/dashboard/settings' },
